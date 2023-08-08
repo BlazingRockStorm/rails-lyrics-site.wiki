@@ -1,3 +1,5 @@
-Welcome to the rails-lyrics-site wiki!
+The Lyrics Site Design
 
-![Lyrics-site-design](https://github.com/BlazingRockStorm/rails-lyrics-site/assets/22587774/aae71dd0-92b3-4abd-9969-676456a91c50)
+![Lyrics-site-design](https://github.com/BlazingRockStorm/rails-lyrics-site/assets/22587774/10a7537c-c833-437e-ac76-dcbf74e526ab)
+
+Still not show the RSpec flow in the design
