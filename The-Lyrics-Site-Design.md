@@ -1,5 +1,3 @@
-The Lyrics Site Design
-
 # System design with AWS AppRunner
 
 # System design with ECS
