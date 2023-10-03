@@ -1,3 +1,8 @@
+# Database design
+
+![Lyrics-site-design-Page-3 drawio](https://github.com/BlazingRockStorm/rails-lyrics-site/assets/22587774/7182bbfa-d1bd-428c-803e-c8e5069318ad)
+
+
 # Production system design
 ## System design with AWS AppRunner
 
