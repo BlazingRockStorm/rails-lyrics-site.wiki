@@ -1,6 +1,6 @@
 # Database design
 
-![Lyrics-site-design-Page-3](https://github.com/BlazingRockStorm/rails-lyrics-site/assets/22587774/6eff8c41-094f-4456-b73c-c1d27f0e421b)
+![Lyrics-site-design-Page-3](https://github.com/BlazingRockStorm/rails-lyrics-site/assets/22587774/61f26f77-9c93-4154-b0c0-32b637e74a62)
 
 
 # Production system design
