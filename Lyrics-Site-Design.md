@@ -1,6 +1,6 @@
 # Database design
 
-![Lyrics-site-design-Page-3 drawio](https://github.com/BlazingRockStorm/rails-lyrics-site/assets/22587774/5b26748d-7514-4097-bba0-52c3246f6cdd)
+![Lyrics-site-design-Page-3 drawio](https://github.com/BlazingRockStorm/rails-lyrics-site/assets/22587774/917ad0fc-1dd7-4862-a77a-cd994e45e7cc)
 
 # Production system design
 ## System design with AWS AppRunner
@@ -9,6 +9,6 @@ This is just the demo deploy, so I don't use the automatic deploy. From branch `
 
 ![Lyrics-site-design-Page-2](https://github.com/BlazingRockStorm/rails-lyrics-site/assets/22587774/ea9f78ff-1bdb-46c2-9299-3ae7b27a07e8)
 
-
 ## System design with ECS
-![Lyrics-site-design](https://github.com/BlazingRockStorm/rails-lyrics-site/assets/22587774/8594f9a8-2e34-4921-8c91-08d08cee315c)
+
+![Lyrics-site-design-Page-1 drawio](https://github.com/BlazingRockStorm/rails-lyrics-site/assets/22587774/d91bc5f3-87f5-4973-920f-64739734d75b)
