@@ -7,8 +7,16 @@
 
 This is just the demo deploy, so I don't use the automatic deploy. From branch `app-runner`, build the image, push to the ECR repository and then deploy with AppRunner
 
+### Deploy flow
+
 ![Lyrics-site-design-Page-2](https://github.com/BlazingRockStorm/rails-lyrics-site/assets/22587774/ea9f78ff-1bdb-46c2-9299-3ae7b27a07e8)
+
+### System architecture
 
 ## System design with ECS
 
+### Deploy flow
+
 ![Lyrics-site-design-Page-1 drawio](https://github.com/BlazingRockStorm/rails-lyrics-site/assets/22587774/d91bc5f3-87f5-4973-920f-64739734d75b)
+
+### System architecture
