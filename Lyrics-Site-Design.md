@@ -20,3 +20,6 @@ This is just the demo deploy, so I don't use the automatic deploy. From branch `
 ![Lyrics-site-design-Page-1 drawio](https://github.com/BlazingRockStorm/rails-lyrics-site/assets/22587774/d91bc5f3-87f5-4973-920f-64739734d75b)
 
 ### System architecture
+
+![Lyrics-site-design-Page-4](https://github.com/user-attachments/assets/7318c6a8-a616-4743-9ee2-fe9feb2a341c)
+
